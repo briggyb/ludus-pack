@@ -1,0 +1,13 @@
+{
+  "_configVersion": 1,
+  "discordEmbedTemplate": {
+    "enabled": true,
+    "authorName": "{player}",
+    "authorIconUrl": "https://mc-heads.net/avatar/{uuid}",
+    "description": "{message}",
+    "color": "#5865F2",
+    "footerText": "",
+    "footerIconUrl": "",
+    "showTimestamp": false
+  }
+}

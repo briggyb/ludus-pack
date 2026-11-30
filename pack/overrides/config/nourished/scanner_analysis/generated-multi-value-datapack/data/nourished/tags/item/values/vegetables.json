@@ -1,0 +1,85 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "brewinandchewin:vegetable_omelet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:baked_cod_stew",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:beef_stew",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bone_broth",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:chicken_soup",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:fish_stew",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:mutton_wrap",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:noodle_soup",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stuffed_pumpkin",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:vegetable_noodles",
+      "required": false
+    },
+    {
+      "id": "lendersdelight:crystallized_coral_potato",
+      "required": false
+    },
+    {
+      "id": "lendersdelight:urchinkin_pumpkin",
+      "required": false
+    },
+    {
+      "id": "minecraft:baked_potato",
+      "required": false
+    },
+    {
+      "id": "starcatcher_delight:steamed_redscaled_tuna",
+      "required": false
+    },
+    {
+      "id": "veggiesdelight:cooked_vegetarian_patty",
+      "required": false
+    },
+    {
+      "id": "veggiesdelight:garlic_bread",
+      "required": false
+    },
+    {
+      "id": "veggiesdelight:mhadjeb",
+      "required": false
+    },
+    {
+      "id": "veggiesdelight:potato_noodle",
+      "required": false
+    },
+    {
+      "id": "veggiesdelight:rice_and_vegetables",
+      "required": false
+    },
+    {
+      "id": "veggiesdelight:zucchini_sandwich",
+      "required": false
+    }
+  ]
+}

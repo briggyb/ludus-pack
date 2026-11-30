@@ -1,0 +1,156 @@
+=== Session Start: 2026-08-28T14:39:14 ===
+
+[UNKNOWN] minecraft:cooked_porkchop
+  Namespace : minecraft
+  Stage     : RECIPE_INHERITANCE
+  Tokens    : []
+  Top Scores: proteins=1.00
+  Confidence: 1.00
+  Time      : 2026-08-28T14:39:14
+
+[UNKNOWN] minecraft:rotten_flesh
+  Namespace : minecraft
+  Stage     : HARD_FALLBACK
+  Tokens    : []
+  Top Scores: 
+  Confidence: 0.00
+  Time      : 2026-08-28T19:50:11
+
+=== Session Start: 2026-08-29T16:42:15 ===
+
+[UNKNOWN] minecraft:rotten_flesh
+  Namespace : minecraft
+  Stage     : HARD_FALLBACK
+  Tokens    : []
+  Top Scores: 
+  Confidence: 0.00
+  Time      : 2026-08-29T16:42:15
+
+=== Session Start: 2026-08-30T02:50:40 ===
+
+[UNKNOWN] minecraft:cooked_porkchop
+  Namespace : minecraft
+  Stage     : RECIPE_INHERITANCE
+  Tokens    : []
+  Top Scores: proteins=1.00
+  Confidence: 1.00
+  Time      : 2026-08-30T02:50:40
+
+[UNKNOWN] veggiesdelight:stuffed_zucchinis
+  Namespace : veggiesdelight
+  Stage     : RECIPE_INHERITANCE
+  Tokens    : []
+  Top Scores: vegetables=0.75, proteins=0.25
+  Confidence: 1.00
+  Time      : 2026-08-30T19:03:19
+
+=== Session Start: 2026-09-02T23:22:12 ===
+
+[UNKNOWN] veggiesdelight:stuffed_zucchinis
+  Namespace : veggiesdelight
+  Stage     : RECIPE_INHERITANCE
+  Tokens    : []
+  Top Scores: vegetables=0.80, proteins=0.20
+  Confidence: 1.00
+  Time      : 2026-09-02T23:22:12
+
+=== Session Start: 2026-09-03T17:04:04 ===
+
+[UNKNOWN] veggiesdelight:stuffed_zucchinis
+  Namespace : veggiesdelight
+  Stage     : RECIPE_INHERITANCE
+  Tokens    : []
+  Top Scores: vegetables=0.80, proteins=0.20
+  Confidence: 1.00
+  Time      : 2026-09-03T17:04:04
+
+=== Session Start: 2026-09-04T11:44:47 ===
+
+[UNKNOWN] veggiesdelight:stuffed_zucchinis
+  Namespace : veggiesdelight
+  Stage     : RECIPE_INHERITANCE
+  Tokens    : []
+  Top Scores: vegetables=0.80, proteins=0.20
+  Confidence: 1.00
+  Time      : 2026-09-04T11:44:47
+
+=== Session Start: 2026-09-04T17:22:44 ===
+
+[UNKNOWN] veggiesdelight:stuffed_zucchinis
+  Namespace : veggiesdelight
+  Stage     : RECIPE_INHERITANCE
+  Tokens    : []
+  Top Scores: vegetables=0.80, proteins=0.20
+  Confidence: 1.00
+  Time      : 2026-09-04T17:22:44
+
+=== Session Start: 2026-09-05T23:53:51 ===
+
+[UNKNOWN] veggiesdelight:cacciatore
+  Namespace : veggiesdelight
+  Stage     : RECIPE_INHERITANCE
+  Tokens    : []
+  Top Scores: vegetables=0.75, proteins=0.25
+  Confidence: 1.00
+  Time      : 2026-09-05T23:53:51
+
+=== Session Start: 2026-09-06T02:45:02 ===
+
+[UNKNOWN] veggiesdelight:cacciatore
+  Namespace : veggiesdelight
+  Stage     : RECIPE_INHERITANCE
+  Tokens    : []
+  Top Scores: vegetables=0.75, proteins=0.25
+  Confidence: 1.00
+  Time      : 2026-09-06T02:45:02
+
+=== Session Start: 2026-09-07T20:18:19 ===
+
+[UNKNOWN] veggiesdelight:cacciatore
+  Namespace : veggiesdelight
+  Stage     : RECIPE_INHERITANCE
+  Tokens    : []
+  Top Scores: vegetables=0.75, proteins=0.25
+  Confidence: 1.00
+  Time      : 2026-09-07T20:18:19
+
+=== Session Start: 2026-09-08T19:04:03 ===
+
+[UNKNOWN] veggiesdelight:cacciatore
+  Namespace : veggiesdelight
+  Stage     : RECIPE_INHERITANCE
+  Tokens    : []
+  Top Scores: vegetables=0.75, proteins=0.25
+  Confidence: 1.00
+  Time      : 2026-09-08T19:04:03
+
+=== Session Start: 2026-09-09T21:43:24 ===
+
+[UNKNOWN] veggiesdelight:cacciatore
+  Namespace : veggiesdelight
+  Stage     : RECIPE_INHERITANCE
+  Tokens    : []
+  Top Scores: vegetables=0.75, proteins=0.25
+  Confidence: 1.00
+  Time      : 2026-09-09T21:43:24
+
+=== Session Start: 2026-09-23T23:04:18 ===
+
+[UNKNOWN] veggiesdelight:cacciatore
+  Namespace : veggiesdelight
+  Stage     : RECIPE_INHERITANCE
+  Tokens    : []
+  Top Scores: vegetables=0.75, proteins=0.25
+  Confidence: 1.00
+  Time      : 2026-09-23T23:04:18
+
+=== Session Start: 2026-09-26T07:15:32 ===
+
+[UNKNOWN] veggiesdelight:cacciatore
+  Namespace : veggiesdelight
+  Stage     : RECIPE_INHERITANCE
+  Tokens    : []
+  Top Scores: vegetables=0.75, proteins=0.25
+  Confidence: 1.00
+  Time      : 2026-09-26T07:15:32
+

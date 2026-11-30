@@ -1,0 +1,22 @@
+[schema]
+version = 4
+
+[stage]
+id = "the_forbidden"
+display_name = "The forbiddens"
+description = "Ce qui restera inaccessible"
+icon = "eternalores:gem_sanguis_vivus"
+
+
+[items] 
+locked = [ 
+    "id:waystones:warp_scroll",
+    "id:waystones:return_scroll",
+    "id:waystones:blank_scroll",
+    "id:waystones:bound_scroll",
+    "id:waystones:portal_scroll",
+    "id:waystones:warp_plate",
+    ]
+
+[recipes] 
+locked_items = [ "mod:mekanism", "mod:waystones" ]

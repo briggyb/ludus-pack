@@ -1,0 +1,19 @@
+{
+  "_configVersion": 23,
+  "_configVersion_comment": "DO NOT MODIFY: Used by NeoEssentials for automatic config updates.",
+  "_notice": "This server is using SPLIT CONFIGURATION FILES.",
+  "_notice_info": "Edit the smaller files in config/neoessentials/ instead of this file.",
+  "_split_config_files": {
+    "main.json": "modules, logging, permissions, kits, economy, localization",
+    "commands.json": "commands",
+    "chat.json": "chat",
+    "teleportation.json": "teleportation",
+    "moderation.json": "moderation",
+    "items.json": "items",
+    "afk.json": "afk",
+    "security.json": "security",
+    "tablist.json": "tablist",
+    "templates/discord_embed.json": "discordEmbedTemplate"
+  },
+  "_restore_instructions": "To restore: delete .split_configs marker and restore from config.json.backup"
+}

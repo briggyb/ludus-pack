@@ -1,0 +1,10 @@
+{
+  "_configVersion": 1,
+  "security": {
+    "enableInputValidation": true,
+    "maxCommandLength": 256,
+    "maxReasonLength": 500,
+    "allowUnsafeCommands": true,
+    "enableCommandLengthEnforcer": true
+  }
+}

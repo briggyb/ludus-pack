@@ -1,0 +1,110 @@
+{
+  "_configVersion": 3,
+  "modules": {
+    "economyEnabled": true,
+    "permissionsEnabled": true,
+    "kitsEnabled": true,
+    "teleportationEnabled": true,
+    "moderationEnabled": true,
+    "chatEnabled": true,
+    "webDashboardEnabled": false,
+    "hologramsEnabled": true,
+    "shopEnabled": true,
+    "auctionHouseEnabled": true,
+    "vaultEnabled": true,
+    "tablistEnabled": true,
+    "resourcePacksEnabled": true,
+    "playerTagsEnabled": true,
+    "discordIntegrationEnabled": false
+  },
+  "logging": {
+    "categories": {
+      "chat": {
+        "normal": true,
+        "debug": false
+      },
+      "economy": {
+        "normal": true,
+        "debug": false
+      },
+      "permissions": {
+        "normal": true,
+        "debug": false
+      },
+      "teleportation": {
+        "normal": true,
+        "debug": false
+      },
+      "moderation": {
+        "normal": true,
+        "debug": false
+      },
+      "auctionHouse": {
+        "normal": true,
+        "debug": false
+      },
+      "kits": {
+        "normal": true,
+        "debug": false
+      },
+      "webDashboard": {
+        "normal": true,
+        "debug": false
+      },
+      "discord": {
+        "normal": true,
+        "debug": false
+      },
+      "config": {
+        "normal": true,
+        "debug": false
+      },
+      "commands": {
+        "normal": true,
+        "debug": false
+      },
+      "general": {
+        "normal": true,
+        "debug": false
+      }
+    }
+  },
+  "permissions": {
+    "useExternalPermissions": true,
+    "defaultGroup": "default",
+    "opsBypassPermissions": true,
+    "vanillaOpFallback": true,
+    "opsBypassEconomyModifierPermissions": false,
+    "wildcardsGrantEconomyModifierPermissions": false,
+    "cachePermissions": true,
+    "permissionCacheExpiryMinutes": 30,
+    "auditLogging": true
+  },
+  "kits": {
+    "skipUsedOneTimeKitsFromKitList": false,
+    "kitAutoEquip": false,
+    "pastebinCreatekit": false,
+    "maxKitsPerPlayer": 10,
+    "allowKitOverride": true,
+    "logKitUsage": true,
+    "commandCosts": {
+      "kit": 0,
+      "createkit": 0,
+      "delkit": 0,
+      "listkits": 0
+    },
+    "newPlayerKit": {
+      "enabled": false,
+      "kitName": ""
+    }
+  },
+  "economy": {
+    "sellMultiplier": 1.0,
+    "allowSellNamedItems": false,
+    "useExternalEconomy": false
+  },
+  "localization": {
+    "language": "",
+    "preserveCustomTranslations": false
+  }
+}

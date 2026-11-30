@@ -1,0 +1,15 @@
+[schema]
+version = 4
+
+[stage]
+id = "the_end"
+display_name = "Mekanism"
+description = "Palier débloquant les technologies de Mekanism"
+icon = "waystones:waystone"
+
+
+[items] 
+locked = [ "mod:mekanism"]
+
+[recipes] 
+locked_items = [ "mod:mekanism", "mod:waystones" ]

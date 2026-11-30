@@ -1,0 +1,204 @@
+{
+  "_configVersion": 2,
+  "chat": {
+    "localization": {
+      "language": "",
+      "preserveCustomTranslations": false
+    },
+    "chat-format": {
+      "default": "<{neoessentials_prefix} {neoessentials_displayname} {neoessentials_suffix}> {MESSAGE}",
+      "group:admin": "&c[Admin] {neoessentials_displayname}: {MESSAGE}",
+      "group:mod": "&2[Mod] {neoessentials_displayname}: {MESSAGE}",
+      "world:creative": "&b[C] {neoessentials_displayname}: {MESSAGE}"
+    },
+    "enableChatEnhancements": true,
+    "clickablePlayerNames": true,
+    "showProfileLinkInChat": true,
+    "autoLinkUrls": true,
+    "allowItemLinks": true,
+    "mentions": {
+      "enabled": true,
+      "highlightColor": "&e",
+      "playSound": true,
+      "soundName": "entity.experience_orb.pickup",
+      "soundVolume": 1.0,
+      "requirePermission": false,
+      "permission": "neoessentials.chat.mention"
+    },
+    "badges": {
+      "enabled": true,
+      "badgePosition": "before_prefix",
+      "useCustomImages": false,
+      "customImageSize": 16,
+      "customImagePath": "config/neoessentials/badges",
+      "autoSendResourcePack": false,
+      "requireResourcePack": false,
+      "resourcePackUrl": "",
+      "resourcePackPrompt": "This server uses custom badge images. Please accept the resource pack for the best experience!",
+      "rankBadges": {
+        "owner": "",
+        "admin": "⭐",
+        "moderator": "️",
+        "helper": "",
+        "vip": "",
+        "vipplus": "",
+        "mvp": "",
+        "builder": "",
+        "developer": ""
+      },
+      "statusIcons": {
+        "enabled": true,
+        "iconPosition": "after_name",
+        "afk": "",
+        "vanished": "",
+        "streaming": "",
+        "muted": ""
+      }
+    },
+    "antiSpam": {
+      "enabled": true,
+      "capsFilter": {
+        "enabled": true,
+        "maxPercentage": 70,
+        "action": "lowercase",
+        "bypassPermission": "neoessentials.chat.caps.bypass",
+        "minimumLength": 5
+      },
+      "repeatFilter": {
+        "enabled": true,
+        "cooldownSeconds": 5,
+        "action": "block",
+        "bypassPermission": "neoessentials.chat.repeat.bypass"
+      },
+      "linkFilter": {
+        "enabled": false,
+        "action": "allow",
+        "whitelist": [
+          "minecraft.net",
+          "neoforged.net",
+          "github.com"
+        ],
+        "bypassPermission": "neoessentials.chat.links.bypass"
+      },
+      "spamFilter": {
+        "enabled": true,
+        "messagesPerPeriod": 5,
+        "periodSeconds": 10,
+        "action": "block",
+        "bypassPermission": "neoessentials.chat.spam.bypass"
+      }
+    },
+    "formatTemplates": {
+      "enabled": false,
+      "activeTemplate": "default",
+      "templates": {
+        "default": "<{neoessentials_prefix} {neoessentials_displayname} {neoessentials_suffix}> {MESSAGE}",
+        "rpg": "&7[Lv.{neoessentials_level}] {neoessentials_prefix}{neoessentials_displayname}&r: {MESSAGE}",
+        "modern": "● {neoessentials_prefix}{neoessentials_displayname} &8› &r{MESSAGE}",
+        "minimal": "{neoessentials_displayname}: {MESSAGE}",
+        "detailed": "&7[{neoessentials_world}] &r<{neoessentials_prefix}{neoessentials_displayname}{neoessentials_suffix}&r> {MESSAGE}",
+        "ranked": "&7[{neoessentials_group}] {neoessentials_prefix}{neoessentials_displayname}&r: {MESSAGE}",
+        "custom": "<{neoessentials_prefix} {neoessentials_displayname} {neoessentials_suffix}> {MESSAGE}"
+      }
+    },
+    "richText": {
+      "enabled": false,
+      "allowGradients": true,
+      "allowRainbow": true
+    },
+    "conditionalFormatting": {
+      "enabled": false,
+      "allowTimeConditionals": true,
+      "allowStatConditionals": true,
+      "allowStateConditionals": true
+    },
+    "channels": {
+      "enabled": true,
+      "team": {
+        "enabled": true,
+        "command": "team",
+        "aliases": [
+          "t",
+          "teamchat"
+        ],
+        "displayName": "&a⛨ Team",
+        "teamBased": true,
+        "default": false,
+        "discord": {
+          "enabled": false,
+          "channelId": ""
+        }
+      },
+      "local": {
+        "enabled": true,
+        "radius": 100,
+        "command": "l",
+        "aliases": [
+          "local",
+          "lc"
+        ],
+        "prefix": "",
+        "default": true,
+        "discord": {
+          "enabled": false,
+          "channelId": ""
+        }
+      },
+      "global": {
+        "enabled": true,
+        "command": "g",
+        "aliases": [
+          "global"
+        ],
+        "prefix": "!",
+        "default": false,
+        "discord": {
+          "enabled": true,
+          "channelId": ""
+        }
+      },
+      "staff": {
+        "enabled": true,
+        "command": "staff",
+        "aliases": [
+          "mod",
+          "admin",
+          "s"
+        ],
+        "prefix": "@",
+        "permission": "neoessentials.chat.staff",
+        "default": false,
+        "discord": {
+          "enabled": true,
+          "channelId": ""
+        }
+      }
+    },
+    "enable-chat-formatting": true,
+    "enable-color-codes": true,
+    "logChatToConsole": true,
+    "muteCommands": [],
+    "messaging": {
+      "socialspyFormat": "",
+      "msgFormatTo": "",
+      "msgFormatFrom": "",
+      "replyFormatTo": "",
+      "replyFormatFrom": ""
+    },
+    "playerChatPermissions": [],
+    "sleepIgnoresAfkPlayers": true,
+    "sleepIgnoresVanishedPlayers": true,
+    "afkListName": "none",
+    "broadcastAfkMessage": true,
+    "deathMessages": true,
+    "vanishingItemsPolicy": "keep",
+    "bindingItemsPolicy": "keep",
+    "sendInfoAfterDeath": true,
+    "allowSilentJoinQuit": false,
+    "customJoinMessage": "none",
+    "customQuitMessage": "none",
+    "customNewUsernameMessage": "none",
+    "useCustomServerFullMessage": false,
+    "hideJoinQuitMessagesAbove": -1
+  }
+}

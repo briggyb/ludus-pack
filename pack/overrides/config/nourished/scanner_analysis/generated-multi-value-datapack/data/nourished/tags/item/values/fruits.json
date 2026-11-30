@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "arsdelight:arch_sauce",
+      "required": false
+    },
+    {
+      "id": "arsdelight:source_berry_tea",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:glow_berry_custard",
+      "required": false
+    },
+    {
+      "id": "fruitsdelight:hawberry_roll",
+      "required": false
+    },
+    {
+      "id": "lendersdelight:glazed_remnant_skull",
+      "required": false
+    },
+    {
+      "id": "lendersdelight:void_popsicle",
+      "required": false
+    }
+  ]
+}

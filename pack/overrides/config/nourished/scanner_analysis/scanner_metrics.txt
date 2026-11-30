@@ -1,0 +1,14 @@
+═══════════════════════════════════════════════════════════════════════════════
+                     SCANNER ANALYSIS METRICS
+═══════════════════════════════════════════════════════════════════════════════
+
+Generated: 2026-08-28T11:47:47.631987278
+
+  Total sources analyzed:       634
+  Single-value:            580
+  Multi-value:             54
+  Ambiguous (manual review):  0
+  Avg secondary count:        1.09
+
+  Multi-value rate:        8.5%
+  Ambiguity rate:             0.0%

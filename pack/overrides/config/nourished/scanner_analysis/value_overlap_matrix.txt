@@ -1,0 +1,13 @@
+═══════════════════════════════════════════════════════════════════════════════
+                     VALUE OVERLAP MATRIX
+═══════════════════════════════════════════════════════════════════════════════
+
+Generated: 2026-08-28T11:47:47.630693152
+Co-occurrence counts for value pairs in multi-value sources.
+
+            proteins    grains      dairy       vegetables  fruits      
+proteins    0           24          2           16          3           
+grains      24          0           4           8           5           
+dairy       2           4           0           0           2           
+vegetables  16          8           0           0           0           
+fruits      3           5           2           0           0           

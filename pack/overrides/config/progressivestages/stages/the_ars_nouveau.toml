@@ -1,0 +1,15 @@
+[schema]
+version = 4
+
+[stage]
+id = "the_ars_nouveau"
+display_name = "Ars Nouveau"
+description = "Palier débloquant les arcanes de Ars Nouveau"
+icon = "waystones:waystone"
+
+
+[items] 
+locked = [ "mod:ars_nouveau"]
+
+[recipes] 
+locked_items = [ "mod:ars_nouveau"]

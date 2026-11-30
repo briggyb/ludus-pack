@@ -1,0 +1,73 @@
+{
+  "_configVersion": 1,
+  "moderation": {
+    "banSettings": {
+      "enablePermanentBans": true,
+      "enableTempBans": true,
+      "enableIPBans": true,
+      "maxBanReason": 500,
+      "defaultBanReason": "Banned by an operator",
+      "autoExpireTempBans": true,
+      "checkExpiredBansInterval": 300,
+      "logBanActions": true,
+      "broadcastBans": false,
+      "banMessageFormat": "You have been banned from this server.\nReason: {reason}\nBanned by: {bannedBy}\n{duration}",
+      "tempBanMessageFormat": "You have been temporarily banned from this server.\nReason: {reason}\nBanned by: {bannedBy}\nExpires: {expiry}",
+      "ipBanMessageFormat": "Your IP address has been banned from this server.\nReason: {reason}\nBanned by: {bannedBy}"
+    },
+    "jailSettings": {
+      "enableJailSystem": true,
+      "requireJailLocation": true,
+      "jailTeleportOnLogin": true,
+      "maxJailReason": 500,
+      "defaultJailReason": "Jailed by an operator",
+      "jailMessageFormat": "You have been jailed.\nReason: {reason}\nJailed by: {jailedBy}\nJail: {jail}",
+      "preventJailEscape": true,
+      "logJailActions": true,
+      "wandItem": "minecraft:stick",
+      "defaultSphereRadius": 10.0,
+      "maxJailsBeforeTempBan": 3,
+      "maxJailsBeforePermBan": 6,
+      "tempBanDurationMinutes": 1440
+    },
+    "vanishSettings": {
+      "enableVanishSystem": true,
+      "vanishOnJoin": false,
+      "hideFromTabList": true,
+      "preventInteraction": true,
+      "broadcastToStaffVanish": false,
+      "BroadcastToAllVanish": false,
+      "logVanishActions": true
+    },
+    "freezeSettings": {
+      "enableFreezeSystem": true,
+      "preventCommands": true,
+      "allowedCommands": [
+        "help",
+        "rules",
+        "appeal"
+      ],
+      "freezeOnLogin": true,
+      "maxFreezeReason": 500,
+      "defaultFreezeReason": "Frozen by an operator",
+      "freezeMessage": "You have been frozen by {freezer}.\nReason: {reason}\nYou cannot move or interact until unfrozen.",
+      "unfreezeMessage": "You have been unfrozen by {unfreezer}",
+      "freezeReminder": "You are currently frozen. Contact staff if you need assistance.",
+      "freezeReminderInterval": 30,
+      "logFreezeActions": true
+    },
+    "kickSettings": {
+      "enableKickSystem": true,
+      "maxKickReason": 500,
+      "defaultKickReason": "Kicked by an operator",
+      "broadcastKicks": false,
+      "kickMessage": "You have been kicked from the server.\nReason: {reason}\nKicked by: {kicker}",
+      "kickAllMessage": "Server maintenance in progress. Please reconnect in a few minutes.",
+      "notifyStaffOnKick": true,
+      "logKickActions": true
+    },
+    "generalSettings": {
+      "staffNotificationPermission": "neoessentials.moderation.notify"
+    }
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "generated": "2026-08-28T11:47:47.624874087",
+  "note": "Secondary value tag recommendations for multi-value sources. Copy entries to data/nourished/tags/item/values/\u003ccategory\u003e.json",
+  "categories": {
+    "proteins": {
+      "target_file": "data/nourished/tags/item/values/proteins.json",
+      "entries": [
+        {
+          "id": "brewinandchewin:quiche_slice",
+          "score": 14.136364,
+          "dominant": "grains"
+        },
+        {
+          "id": "brewinandchewin:pizza_slice",
+          "score": 12.136364,
+          "dominant": "grains"
+        },
+        {
+          "id": "brewinandchewin:cheesy_pasta",
+          "score": 10.136364,
+          "dominant": "grains"
+        },
+        {
+          "id": "brewinandchewin:cocoa_fudge",
+          "score": 10.136364,
+          "dominant": "grains"
+        },
+        {
+          "id": "brewinandchewin:horror_lasagna",
+          "score": 10.136364,
+          "dominant": "grains"
+        },
+        {
+          "id": "brewinandchewin:kimchi",
+          "score": 10.136364,
+          "dominant": "grains"
+        },
+        {
+          "id": "brewinandchewin:kippers",
+          "score": 10.136364,
+          "dominant": "grains"
+        },
+        {
+          "id": "brewinandchewin:pickled_pickles",
+          "score": 10.136364,
+          "dominant": "grains"
+        },
+        {
+          "id": "brewinandchewin:scarlet_pierogi",
+          "score": 10.136364,
+          "dominant": "grains"
+        },
+        {
+          "id": "brewinandchewin:sweet_berry_jam",
+          "score": 10.136364,
+          "dominant": "fruits"
+        },
+        {
+          "id": "starcatcher_delight:weather_soup",
+          "score": 7.08098,
+          "dominant": "vegetables"
+        },
+        {
+          "id": "brewinandchewin:ham_and_cheese_sandwich",
+          "score": 1.0,
+          "dominant": "dairy"
+        },
+        {
+          "id": "farmersdelight:cod_roll",
+          "score": 1.0,
+          "dominant": "grains"
+        },
+        {
+          "id": "farmersdelight:hamburger",
+          "score": 1.0,
+          "dominant": "grains"
+        },
+        {
+          "id": "farmersdelight:kelp_roll",
+          "score": 1.0,
+          "dominant": "grains"
+        },
+        {
+          "id": "farmersdelight:noodle_soup",
+          "score": 1.0,
+          "dominant": "grains"
+        },
+        {
+          "id": "farmersdelight:pasta_with_meatballs",
+          "score": 1.0,
+          "dominant": "grains"
+        },
+        {
+          "id": "farmersdelight:pasta_with_mutton_chop",
+          "score": 1.0,
+          "dominant": "grains"
+        },
+        {
+          "id": "farmersdelight:salmon_roll",
+          "score": 1.0,
+          "dominant": "grains"
+        },
+        {
+          "id": "farmersdelight:squid_ink_pasta",
+          "score": 1.0,
+          "dominant": "grains"
+        },
+        {
+          "id": "farmersdelight:stuffed_potato",
+          "score": 1.0,
+          "dominant": "grains"
+        },
+        {
+          "id": "farmersdelight:vegetable_noodles",
+          "score": 1.0,
+          "dominant": "grains"
+        },
+        {
+          "id": "fruitsdelight:fig_chicken_stew",
+          "score": 1.0,
+          "dominant": "fruits"
+        },
+        {
+          "id": "lendersdelight:coral_chunk_sandwich",
+          "score": 1.0,
+          "dominant": "grains"
+        },
+        {
+          "id": "lendersdelight:void_custard",
+          "score": 1.0,
+          "dominant": "dairy"
+        },
+        {
+          "id": "farmersdelight:kelp_roll_slice",
+          "score": 0.5,
+          "dominant": "grains"
+        },
+        {
+          "id": "lendersdelight:koboleton_pumpkin",
+          "score": 0.5,
+          "dominant": "vegetables"
+        }
+      ]
+    },
+    "grains": {
+      "target_file": "data/nourished/tags/item/values/grains.json",
+      "entries": [
+        {
+          "id": "brewinandchewin:sweet_berry_jam",
+          "score": 15.454546,
+          "dominant": "fruits"
+        },
+        {
+          "id": "brewinandchewin:flaxen_cheese_wedge",
+          "score": 1.0,
+          "dominant": "dairy"
+        },
+        {
+          "id": "brewinandchewin:ham_and_cheese_sandwich",
+          "score": 1.0,
+          "dominant": "dairy"
+        },
+        {
+          "id": "brewinandchewin:scarlet_cheese_wedge",
+          "score": 1.0,
+          "dominant": "dairy"
+        },
+        {
+          "id": "lendersdelight:void_custard",
+          "score": 1.0,
+          "dominant": "dairy"
+        },
+        {
+          "id": "farmersdelight:cake_slice",
+          "score": 0.5,
+          "dominant": "fruits"
+        }
+      ]
+    },
+    "fruits": {
+      "target_file": "data/nourished/tags/item/values/fruits.json",
+      "entries": [
+        {
+          "id": "farmersdelight:glow_berry_custard",
+          "score": 1.0,
+          "dominant": "dairy"
+        },
+        {
+          "id": "lendersdelight:void_popsicle",
+          "score": 1.0,
+          "dominant": "dairy"
+        },
+        {
+          "id": "arsdelight:arch_sauce",
+          "score": 0.5,
+          "dominant": "grains"
+        },
+        {
+          "id": "fruitsdelight:hawberry_roll",
+          "score": 0.5,
+          "dominant": "grains"
+        },
+        {
+          "id": "arsdelight:source_berry_tea",
+          "score": 0.375,
+          "dominant": "grains"
+        },
+        {
+          "id": "lendersdelight:glazed_remnant_skull",
+          "score": 0.375,
+          "dominant": "proteins"
+        }
+      ]
+    },
+    "vegetables": {
+      "target_file": "data/nourished/tags/item/values/vegetables.json",
+      "entries": [
+        {
+          "id": "brewinandchewin:vegetable_omelet",
+          "score": 1.0,
+          "dominant": "proteins"
+        },
+        {
+          "id": "farmersdelight:baked_cod_stew",
+          "score": 1.0,
+          "dominant": "proteins"
+        },
+        {
+          "id": "farmersdelight:beef_stew",
+          "score": 1.0,
+          "dominant": "proteins"
+        },
+        {
+          "id": "farmersdelight:bone_broth",
+          "score": 1.0,
+          "dominant": "proteins"
+        },
+        {
+          "id": "farmersdelight:chicken_soup",
+          "score": 1.0,
+          "dominant": "proteins"
+        },
+        {
+          "id": "farmersdelight:fish_stew",
+          "score": 1.0,
+          "dominant": "proteins"
+        },
+        {
+          "id": "farmersdelight:mutton_wrap",
+          "score": 1.0,
+          "dominant": "proteins"
+        },
+        {
+          "id": "farmersdelight:noodle_soup",
+          "score": 1.0,
+          "dominant": "grains"
+        },
+        {
+          "id": "farmersdelight:stuffed_pumpkin",
+          "score": 1.0,
+          "dominant": "proteins"
+        },
+        {
+          "id": "farmersdelight:vegetable_noodles",
+          "score": 1.0,
+          "dominant": "grains"
+        },
+        {
+          "id": "lendersdelight:crystallized_coral_potato",
+          "score": 1.0,
+          "dominant": "proteins"
+        },
+        {
+          "id": "lendersdelight:urchinkin_pumpkin",
+          "score": 1.0,
+          "dominant": "proteins"
+        },
+        {
+          "id": "minecraft:baked_potato",
+          "score": 1.0,
+          "dominant": "grains"
+        },
+        {
+          "id": "veggiesdelight:cooked_vegetarian_patty",
+          "score": 0.5,
+          "dominant": "proteins"
+        },
+        {
+          "id": "veggiesdelight:mhadjeb",
+          "score": 0.5,
+          "dominant": "grains"
+        },
+        {
+          "id": "veggiesdelight:potato_noodle",
+          "score": 0.5,
+          "dominant": "grains"
+        },
+        {
+          "id": "veggiesdelight:garlic_bread",
+          "score": 0.4,
+          "dominant": "grains"
+        },
+        {
+          "id": "veggiesdelight:rice_and_vegetables",
+          "score": 0.4,
+          "dominant": "grains"
+        },
+        {
+          "id": "starcatcher_delight:steamed_redscaled_tuna",
+          "score": 0.375,
+          "dominant": "proteins"
+        },
+        {
+          "id": "veggiesdelight:zucchini_sandwich",
+          "score": 0.375,
+          "dominant": "grains"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "total": 634,
+    "single_value": 580,
+    "multi_value": 54,
+    "ambiguous": 0,
+    "average_secondary_count": 1.0925925925925926
+  }
+}
