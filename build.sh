@@ -36,6 +36,7 @@ S=$(sha256sum _site/ludus-modpack-latest.mrpack | cut -d' ' -f1)
   echo "<h1>ludus pack $L</h1>"
   echo '<p>In Prism Launcher: Add Instance &rarr; Import &rarr; paste'
   echo '<code>https://packs.monstrouscreatures.com/ludus-modpack-latest.mrpack</code>. Server: <code>mc.monstrouscreatures.com</code>.</p>'
+  echo '<p>To update: in Prism, right-click the instance &rarr; Edit &rarr; Modrinth &rarr; paste the same URL &rarr; update. The URL never changes.</p>'
   echo "<p>latest = $L, sha256 <code>$S</code></p>"
   echo '<h2>Releases</h2><ul>'
   for f in $(ls releases/*.mrpack | LC_ALL=C sort); do

@@ -17,4 +17,4 @@ Changed from it: the name and version (`pack/modrinth.index.json`), and `overrid
 1. Edit `pack/`; bump `versionId` (`1.2.006-ludus.3`, ...).
 2. `bash build.sh release`; write `releases/<versionId>-changes.md`; commit and push. The new release is live at its own URL; `latest` does not move.
 3. On Catacombs, import the **versioned** URL and deploy (Catacombs `docs/ludus.md`).
-4. Only when ludus is `READY` on it: set `LATEST` to the new versionId, commit, push. Players: Prism -> Update Pack.
+4. Only when ludus is `READY` on it **and** Stephane's Prism client has joined on it (a server deploy cannot catch a client break, F-086): set `LATEST` to the new versionId, commit, push. Players: Prism -> right-click the instance -> Edit -> Modrinth -> paste `https://packs.monstrouscreatures.com/ludus-modpack-latest.mrpack` -> update. The same URL every time; no auto-update at launch (Stephane, 2026-12-01).
