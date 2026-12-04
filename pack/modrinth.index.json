@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "1.2.006-ludus.3",
+  "versionId": "1.2.006-ludus.4",
   "name": "ludus",
   "summary": "The ludus server pack (mc.monstrouscreatures.com). Based on Erevos Modpack Officiel 1.2.006.",
   "dependencies": {
