@@ -19,4 +19,4 @@ locked = [
     ]
 
 [recipes] 
-locked_items = [ "mod:mekanism", "mod:waystones" ]
+locked_items = [ "mod:waystones" ]

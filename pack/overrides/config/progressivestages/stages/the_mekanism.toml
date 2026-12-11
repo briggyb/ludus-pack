@@ -2,7 +2,7 @@
 version = 4
 
 [stage]
-id = "the_end"
+id = "the_mekanism"
 display_name = "Mekanism"
 description = "Palier débloquant les technologies de Mekanism"
 icon = "waystones:waystone"
@@ -13,3 +13,12 @@ locked = [ "mod:mekanism"]
 
 [recipes] 
 locked_items = [ "mod:mekanism", "mod:waystones" ]
+
+# Auto-grant: the first diamond mined (vanilla advancement "Diamonds!").
+[[triggers]]
+mode = "all_of"
+description = "Miner son premier diamant"
+
+  [[triggers.conditions]]
+  type = "advancement"
+  advancement = "minecraft:story/mine_diamond"

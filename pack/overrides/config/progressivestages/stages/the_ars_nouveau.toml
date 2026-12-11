@@ -13,3 +13,12 @@ locked = [ "mod:ars_nouveau"]
 
 [recipes] 
 locked_items = [ "mod:ars_nouveau"]
+
+# Auto-grant: first trip to the Nether (vanilla advancement "We Need to Go Deeper").
+[[triggers]]
+mode = "all_of"
+description = "Entrer dans le Nether"
+
+  [[triggers.conditions]]
+  type = "advancement"
+  advancement = "minecraft:story/enter_the_nether"
